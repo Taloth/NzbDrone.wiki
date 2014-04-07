@@ -1,4 +1,5 @@
-## Basic Usage
+### Basic Usage
+
 NzbDrone will automate the task of searching for episodes from your favorite TV series posted to Usenet. The basic setup steps are as follows:
 
 1. Add one or more Usenet Indexers
@@ -20,12 +21,12 @@ _(Settings -> Indexer)_
 
 NzbDrone comes pre-configured for one free indexing services, Wombles. It is recommended that you add at least one other indexer, which will require you to sign up with one and receive an API key. This is required to perform manual searches for wanted episodes.
 
-## Configure the Drone Factory folder
+### Configure the Drone Factory folder
 _(Settings -> Download Client -> Options)_
 
 The Drone Factory is the folder that your download client will move completed downloads into. NzbDrone will monitor this folder regularly for the presence of new files. This folder should be different than your regular completed downloads folder, and should only be used for files that should be processed by NzbDrone.
 
-## Connect to a Download Client
+### Connect to a Download Client
 _(Settings -> Download Client)_
 
 One download client is required, which NzbDrone will send NZB files to. The most popular is [SabNzbd](http://sabnzbd.org/).

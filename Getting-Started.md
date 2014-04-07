@@ -40,7 +40,7 @@ To connect to an installed instance of Sabnzbd:
 > * **Name** - Can be anything
 > * **Host** - Host computer running Sabnzbd. _default: localhost_
 > * **Port** - Port of Sabnzbd installation. _default: 8080_
-> * **API Key** - Port of Sabnzbd installation. _default: 8080_
+> * **API Key** - Sabnzbd API key, if set. _default: none_
 > * **Username** - Sabnzbd login name, if set. _default: none_
 > * **Username** - Sabnzbd password, if set. _default: none_
 > * **Category** - Optional category that the download will have within Sabnzbd. Category is usually used to have Sabnzbd move downloads to the Drone Factory.

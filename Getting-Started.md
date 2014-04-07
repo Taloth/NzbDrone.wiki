@@ -16,7 +16,7 @@ Once these steps are completed the workflow is:
 5. When NzbDrone detects a new file in the Factory Folder, it will look at the file's name to determine what show and episode it is, rename it to a standardized filename, and move it to your show's root folder.
 
 
-## Adding an Indexer
+### Adding an Indexer
 _(Settings -> Indexer)_
 
 NzbDrone comes pre-configured for one free indexing services, Wombles. It is recommended that you add at least one other indexer, which will require you to sign up with one and receive an API key. This is required to perform manual searches for wanted episodes.

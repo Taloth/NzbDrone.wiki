@@ -47,3 +47,27 @@ To connect to an installed instance of Sabnzbd:
 > * **Recent Priority** - Download priority for episodes that aired within the last 14 days.
 > * **Older Priority** - Download priority for episodes that aired more than 14 days ago.
 > * **Use SSL** - Connect to Sabnzbd via HTTPS, if configured. _default: no_
+
+### Adding TV Series
+_(Series -> Add Series)_
+
+#### Adding existing series from disk
+
+1. Click the _Import Existing Series from Disk_ button.
+2. Enter a full path to a root folder that contains your shows. _(For example, if you have shows in the path C:\Video\TV\The Simpsons you would enter the path C:\Video\TV\)_
+3. For each folder within that root folder, NzbDrone will attempt to match to a TV Series. You must confirm each match by clicking the green _Add_ button. You can also specify the Starting Season and Quality Profile (see below).
+
+#### Adding new series
+
+1. Start typing the name of a wanted series. A list of matches will be presented.
+2. Find the desired series and confirm it by pressing the green _Add_ button. You can also specify the Starting Season and Quality Profile. If this is your first series you must also specify a Path. See below.
+
+**Starting Season** - Select the season of the show that you want NzbDrone to monitor for new usenet releases. By default the first season will be selected, which means that NzbDrone will monitor all episodes of the show.
+
+**Quality Profile** - Controls the file size and quality desired for download. More information [here](https://github.com/NzbDrone/NzbDrone/wiki/Quality-Profiles).
+
+**Path** - The directory where you keep your TV series files. If you have not set a path before, you will need to do so now by selecting _Add a different path_
+
+#### What happens next?
+
+NzbDrone does not actively search for episodes to download. It only monitors your indexers' newly-uploaded files. These are usually recently-aired episodes. To have NzbDrone search for older episodes that have already been posted to usenet, you can do a search on a specific season or episode from the series detail page.
